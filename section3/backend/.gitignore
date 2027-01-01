@@ -35,3 +35,7 @@ build/
 target/
 .idea/
 .git_backup/
+
+.git_backup/
+.idea/
+target/
